@@ -1,0 +1,6 @@
+{
+  "name": "Jeancy IA Assistant",
+  "description": "Système officiel de prise de commandes et assistant IA commercial pour Jeancy Business #World (Former - Équiper - Accompagner).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
